@@ -48,22 +48,6 @@
 
 不需要 npm、构建工具或联网。
 
-### 部署到 GitHub Pages
-
-1. 把 `globe.html`、`globe-preview.png`、`globe-preview-en.png`、`globe-measure-preview.png` 推到 `main` 分支
-2. 打开仓库 **Settings → Pages**
-3. **Build and deployment** 选择 `Deploy from a branch`
-4. 分支选 `main`，目录选 `/ (root)`，保存
-5. 稍等片刻后访问：
-
-`https://<你的用户名>.github.io/<仓库名>/globe.html`
-
-如果希望根路径直接打开，把 `globe.html` 重命名为 `index.html` 即可。
-
-英文启动参数：
-
-`https://<你的用户名>.github.io/<仓库名>/globe.html?lang=en`
-
 ### 功能
 
 #### 渲染
@@ -172,13 +156,11 @@
 
 ### 项目结构
 
-```text
 globe.html                 # 完整单文件应用
 globe-preview.png          # 中文界面预览
 globe-preview-en.png       # English UI preview
 globe-measure-preview.png  # 测距模式预览
 README.md
-```
 
 ### 素材与授权
 
@@ -222,22 +204,6 @@ The goal is more than a spinning globe: it tries to keep **time, solar geometry,
 3. Make sure WebGL/hardware acceleration is enabled if necessary
 
 No npm, bundler or network connection is required.
-
-### Deploy to GitHub Pages
-
-1. Push `globe.html`, `globe-preview.png`, `globe-preview-en.png` and `globe-measure-preview.png` to `main`
-2. Open **Settings → Pages**
-3. Choose `Deploy from a branch` under **Build and deployment**
-4. Select `main` and `/ (root)`, then save
-5. After a moment, open:
-
-`https://<your-username>.github.io/<repo>/globe.html`
-
-To serve it from the root path, rename `globe.html` to `index.html`.
-
-Direct English entry:
-
-`https://<your-username>.github.io/<repo>/globe.html?lang=en`
 
 ### Features
 
